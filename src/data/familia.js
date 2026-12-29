@@ -17,15 +17,17 @@
 //   (ex.: "Marta Alves Wally" e o cônjuge "Wandir Wially Junior").
 //
 // Qualidade do dado:
-// - "provado": respaldado por documento. NENHUM dado desta extração é provado,
-//   porque a fonte é apenas o registro do site antigo, sem documento anexado.
+// - "provado": respaldado por documento lido. Vale para a filiação de
+//   Anderson e o nome dos quatro avós, pela certidão de nascimento dele
+//   (Cartório Santa Cruz, 2º Subdistrito de Campinas, 14/07/1997).
+//   O restante segue memória ou pista do site antigo.
 // - "memória": registrado no site antigo como dado da família, sem documento
 //   na fonte para conferir.
 // - "pista": placeholder, fórmula de idade ou anotação incompleta na fonte;
 //   serve como ponto de partida para confirmar, não como fato.
 
 export const legendaQualidade = {
-  provado: "Respaldado por documento. Nenhum dado desta extração tem esse nível.",
+  provado: "Respaldado por documento lido, como a certidão de nascimento de Anderson.",
   memoria: "Registrado no site antigo, sem documento na fonte para conferir.",
   pista: "Placeholder, fórmula ou anotação incompleta na fonte; confirmar antes de publicar como fato.",
 };
@@ -34,7 +36,22 @@ export const familia = {
   fonte: [
     "website-familiaalves/src/page/Arvore.jsx",
     "website-familiaalves/src/App.jsx",
+    "Certidão de nascimento de Anderson Marlon Tomaz Alves, Cartório Santa Cruz, 2º Subdistrito de Campinas, registro de 14/07/1997 (arquivo fora do repositório)",
   ],
+
+  // Vínculo provado pela certidão de nascimento de Anderson.
+  vinculoProvado: {
+    pessoa: "Anderson Marlon Tomaz Alves",
+    nascimento: "25/05/1997",
+    localNascimento: "Maternidade do Hospital Dr. Albert Sabin, Campinas, SP",
+    pai: { nome: "Marcos Alves", naturalidade: "Campinas, SP" },
+    mae: { nome: "Filomena de Jesus da Silva", naturalidade: "São Paulo, SP" },
+    avosPaternos: ["Pompílio Alves Filho", "Lourdes Tomaz Alves"],
+    avosMaternos: ["Benedito Candido da Silva Filho", "Maria Helena Ocanha da Silva"],
+    qualidade: "provado",
+    notaQualidade:
+      "Filiação e avós conforme a certidão. A certidão grafa Pompilio sem acento e o pai só como Marcos Alves, sem Ceneme; as grafias do site antigo foram mantidas nos demais campos.",
+  },
 
   patriarcas: [
     {
@@ -48,9 +65,9 @@ export const familia = {
         "Representado como Rei no brasão da Família Alves (App.jsx).",
         "Bombeiro, sua principal profissão, segundo o texto do brasão (App.jsx).",
       ],
-      qualidade: "memória",
+      qualidade: "provado",
       notaQualidade:
-        "Nome e observações registrados no site antigo; nenhuma data consta na fonte, por isso nascimento e falecimento são null.",
+        "Nome e vínculo de avô paterno de Anderson provados pela certidão de nascimento dele. Profissão e brasão seguem memória do site antigo; nenhuma data consta, por isso nascimento e falecimento são null.",
     },
     {
       id: "lourdes-tomaz-alves",
@@ -63,9 +80,9 @@ export const familia = {
         "Representada como Rainha no brasão da Família Alves (App.jsx).",
         "Frase atribuída a ela no texto do brasão: Ebenézer (אבנעזר), \"Até aqui nos ajudou o Senhor\" (App.jsx).",
       ],
-      qualidade: "memória",
+      qualidade: "provado",
       notaQualidade:
-        "Nome e observações registrados no site antigo; nenhuma data consta na fonte, por isso nascimento e falecimento são null.",
+        "Nome e vínculo de avó paterna de Anderson provados pela certidão de nascimento dele. Frase Ebenézer e brasão seguem memória do site antigo; nenhuma data consta, por isso nascimento e falecimento são null.",
     },
   ],
 
@@ -227,9 +244,9 @@ export const familia = {
       ],
       netos: null,
       bisnetos: null,
-      qualidade: "memória",
+      qualidade: "provado",
       notaQualidade:
-        "Anderson consta entre os filhos de Marcos Alves Ceneme, com a anotação (Filomena) exatamente como registrada. Netos constam só como placeholder comentado, por isso null.",
+        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo, confirmando a anotação (Filomena). Data de nascimento e sobrenome Ceneme seguem memória do site antigo. Netos constam só como placeholder comentado, por isso null.",
     },
     {
       id: "maria-alves",

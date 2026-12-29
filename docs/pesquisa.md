@@ -1,6 +1,6 @@
 # Pesquisa genealógica - Família Alves de Campinas
 
-Nota inicial aberta em 29/12/2026. Estado: levantamento de partida, sem nenhuma geração nova provada ainda.
+Nota inicial aberta em 29/12/2026. Estado: primeira prova documental lida em 29/12/2026, a certidão de nascimento de Anderson, que prova a filiação dele e o nome dos quatro avós. Nenhuma geração anterior aos patriarcas provada ainda.
 
 Método de referência: repositório `jotage0410/genealogia-brasil` (https://github.com/jotage0410/genealogia-brasil), adaptado a estas regras:
 
@@ -26,6 +26,17 @@ Método de referência: repositório `jotage0410/genealogia-brasil` (https://git
 
 Estes itens são a memória da família registrada por Anderson. São o ponto de partida da pesquisa, não prova documental. Cada um deles vira fato documentado só quando um papel ou um relato identificado confirmar.
 
+### Fatos provados por documento (certidão de nascimento de Anderson, lida em 29/12/2026)
+
+Fonte: certidão de nascimento de Anderson Marlon Tomaz Alves, Cartório Santa Cruz, 2º Subdistrito de Campinas, registro lavrado em 14/07/1997. Arquivo enviado por Anderson e guardado fora do repositório; números de documento pessoal não são transcritos nesta nota.
+
+- Anderson nasceu em 25/05/1997, na Maternidade do Hospital Dr. Albert Sabin, no 2º Subdistrito de Campinas, SP. Qualidade: provado.
+- Pai: Marcos Alves, natural de Campinas, SP. Mãe: Filomena de Jesus da Silva, natural de São Paulo, SP. Qualidade: provado. No site antigo o pai consta como Marcos Alves Ceneme; a certidão registra só Marcos Alves, divergência de grafia a conferir, sem apagar nenhuma das formas.
+- Avós paternos: Pompílio Alves Filho (grafado sem acento na certidão, Pompilio) e Lourdes Tomaz Alves. Qualidade: provado. Isso confirma documentalmente que os patriarcas são os avós paternos de Anderson e que Marcos é filho do casal.
+- Avós maternos: Benedito Candido da Silva Filho e Maria Helena Ocanha da Silva. Qualidade: provado. É o ramo materno, fora do brasão Alves, registrado aqui porque a certidão o nomeia.
+- O que a certidão não prova: datas e lugares de nascimento, casamento e falecimento dos patriarcas, nome dos pais deles, profissão de bombeiro e a casa na Chácara Primavera seguem como memória familiar até outro documento confirmar.
+- Leitura de caminho, ainda inferência: Marcos natural de Campinas indica a família já em Campinas na geração dos filhos dos patriarcas; Filomena natural da capital indica o ramo materno vindo de São Paulo. Nenhuma das duas coisas diz onde Pompílio e Lourdes nasceram.
+
 ### Resultado das buscas públicas já feitas
 
 - As buscas públicas já realizadas não localizaram Pompílio Alves Filho nem Lourdes Tomaz Alves em fonte aberta.
@@ -46,7 +57,7 @@ Estes itens são a memória da família registrada por Anderson. São o ponto de
 | Lacuna | Por que importa | Quem pode fechar |
 | --- | --- | --- |
 | Datas e lugares de nascimento de Pompílio e de Lourdes | Abre a geração anterior e define a cidade de origem | Certidão de casamento ou óbito; relato do parente mais velho |
-| Nome dos pais dos dois patriarcas (avós e bisavós de Anderson) | É o próximo elo da árvore | Certidão de casamento do casal; certidão de nascimento de um filho |
+| Nome dos pais dos dois patriarcas (bisavós de Anderson) | É o próximo elo da árvore. Os avós de Anderson já estão provados pela certidão dele: paternos Pompílio e Lourdes, maternos Benedito Candido da Silva Filho e Maria Helena Ocanha da Silva | Certidão de casamento do casal; certidão de nascimento de um filho dos patriarcas |
 | Data e lugar do casamento | Costuma trazer idade, naturalidade e filiação dos dois | Cartório ou igreja; foto ou certidão guardada em casa |
 | Origem antes de Campinas e caminho até a Chácara Primavera | Explica a chegada ao bairro e possíveis cidades anteriores | Relato familiar; prontuário do bombeiro; escritura da casa |
 | Unidade, período e posto de Pompílio no Corpo de Bombeiros | O prontuário funcional costuma ter filiação, endereço e dependentes | Corpo de Bombeiros de São Paulo; documentos guardados em casa |
@@ -136,6 +147,7 @@ A ordem abaixo vai do papel mais perto para o mais longe. Cada passo só começa
 | --- | --- | --- | --- | --- |
 | 29/12/2026 | Abertura | Registro de Anderson e site antigo da família | Patriarcas, filhos 1952 a 1990, casa na Chácara Primavera, ramo em Mato Grosso | Base registrada na seção 1, sem documento conferido ainda |
 | 29/12/2026 | Busca pública | Fontes abertas na internet | Pompílio Alves Filho e Lourdes Tomaz Alves | Não localizados; só homônimos sem identificador de ligação. Nenhum adotado |
+| 29/12/2026 | Passo 0, papel em casa | Certidão de nascimento de Anderson, Cartório Santa Cruz, 2º Subdistrito de Campinas, registro de 14/07/1997 | Filiação e avós | Provado: pai Marcos Alves, de Campinas; mãe Filomena de Jesus da Silva, de São Paulo; avós paternos Pompílio Alves Filho e Lourdes Tomaz Alves; avós maternos Benedito Candido da Silva Filho e Maria Helena Ocanha da Silva |
 
 Próximas linhas entram aqui a cada busca feita, com link ou referência do livro, página e termo quando houver.
 
