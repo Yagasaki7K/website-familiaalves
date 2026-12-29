@@ -36,3 +36,62 @@ a{color:var(--azul2);text-decoration:none}
 .flutua{animation:flutuar 5s ease-in-out infinite}
 @media(max-width:34rem){.wrap{padding:2rem 1rem}.grid{gap:.75rem}.card{padding:1rem}}
 @media(prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}.flutua{animation:none}.card{transition:none}}
+
+/* Árvore genealógica de verdade: patriarcas no topo, linhas de ligação
+   entre pais e filhos, ramos expansíveis, zoom e arrastar para navegar. */
+.arvore-wrap{max-width:1280px}
+.tree-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1.2rem 0 .8rem}
+.tree-controls button{font:inherit;font-size:.92rem;padding:.45rem .9rem;border:1px solid #d8cba3;border-radius:999px;background:#fff;color:var(--azul);cursor:pointer;transition:background .25s ease,color .25s ease,transform .25s ease}
+.tree-controls button:hover{background:var(--azul);color:#fff;transform:translateY(-1px)}
+.tree-zoom{min-width:3.4rem;text-align:center;font-weight:700;color:var(--azul)}
+.tree-viewport{overflow:auto;max-height:80vh;border:1px solid #e5dcc4;border-radius:18px;background:radial-gradient(circle,#e9dfc6 1.2px,transparent 1.3px) 0 0/26px 26px,#fffdf6;cursor:grab;box-shadow:inset 0 0 60px rgba(18,58,109,.06)}
+.tree-viewport.arrastando{cursor:grabbing}
+.tree-spacer{margin:0 auto;position:relative}
+.tree-scale{position:absolute;top:0;left:0;transform-origin:top left;width:max-content;padding:2.2rem 2.6rem 2.6rem}
+
+/* Ligações: cada li desenha metade da barra dos irmãos e a descida do pai. */
+.tree,.tree ul{display:flex;justify-content:center;position:relative;margin:0;padding:1.7rem 0 0;list-style:none}
+.tree{padding-top:0}
+.tree li{display:flex;flex-direction:column;align-items:center;position:relative;padding:1.7rem .45rem 0}
+.tree li::before,.tree li::after{content:'';position:absolute;top:0;right:50%;width:50%;height:1.7rem;border-top:2px solid var(--dourado)}
+.tree li::after{right:auto;left:50%;border-left:2px solid var(--dourado)}
+.tree li:only-child{padding-top:0}
+.tree li:only-child::before,.tree li:only-child::after{display:none}
+.tree li:first-child::before,.tree li:last-child::after{border:0 none}
+.tree li:last-child::before{border-right:2px solid var(--dourado);border-radius:0 10px 0 0}
+.tree li:first-child::after{border-radius:10px 0 0 0}
+.tree ul::before{content:'';position:absolute;top:0;left:50%;width:0;height:1.7rem;border-left:2px solid var(--dourado)}
+.tree>li>ul::before{height:1.7rem}
+.tree ul.ramo{animation:ramoIn .5s ease both;transform-origin:top center}
+@keyframes ramoIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@keyframes nodeIn{from{opacity:0;transform:translateY(16px) scale(.95)}to{opacity:1;transform:none}}
+
+/* Nós: largura única por geração, conteúdo nunca estica o cartão. */
+.tnode{width:11.5rem;background:#fff;border:1px solid #e5dcc4;border-top:4px solid var(--dourado);border-radius:14px;padding:.85rem .9rem;text-align:center;box-shadow:0 6px 18px rgba(18,58,109,.08);animation:nodeIn .65s ease backwards;animation-delay:var(--d,0ms);transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.tnode:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,58,109,.16)}
+.tnode.small{width:9.5rem;padding:.65rem .7rem;border-top-color:var(--azul2)}
+.tnode.patriarca{width:13rem;border-top-color:var(--azul);background:linear-gradient(180deg,#fff,#f4ecd4)}
+.tnode.death{border-top-color:#8a8f98;opacity:.94}
+.tnode.selecionado{border-color:var(--azul);box-shadow:0 0 0 3px rgba(201,162,39,.45),0 16px 34px rgba(18,58,109,.16)}
+.tnode.destaque{border-color:var(--dourado);box-shadow:0 0 0 3px rgba(201,162,39,.5)}
+.tnode strong{display:block;line-height:1.25;overflow-wrap:anywhere}
+.tnode-papel{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--azul2);margin-bottom:.3rem}
+.tnode-datas{display:block;margin-top:.4rem;font-size:.86rem;color:var(--muted);line-height:1.4}
+.tnode-conjuge{display:block;margin-top:.45rem;font-size:.86rem;color:var(--azul);background:#f0e8d2;border-radius:999px;padding:.22rem .55rem;line-height:1.35}
+.tnode-anotacao{display:block;margin-top:.25rem;font-size:.82rem;color:var(--muted)}
+.tnode-badge{display:inline-block;margin-top:.45rem;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7a5d00;background:#f3d97b;border-radius:999px;padding:.18rem .55rem}
+.tnode-main{display:block;width:100%;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:center}
+.tnode-toggle{margin-top:.65rem;font:inherit;font-size:.82rem;font-weight:700;padding:.38rem .75rem;border:1px solid var(--dourado);border-radius:999px;background:#fff8e1;color:#7a5d00;cursor:pointer;transition:background .25s ease,color .25s ease}
+.tnode-toggle:hover{background:var(--dourado);color:#fff}
+
+/* Casal no topo: dois cartões unidos pela linha do casamento. */
+.couple{display:flex;align-items:center}
+.couple-item{display:flex;align-items:center}
+.couple-link{position:relative;width:3.2rem;height:2px;background:var(--dourado);flex:none}
+.couple-heart{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fffdf6;color:#b8860b;border:1px solid var(--dourado);border-radius:50%;width:1.7rem;height:1.7rem;display:grid;place-items:center;font-size:.85rem}
+
+.tree-legenda{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;color:var(--muted);font-size:.92rem;margin:.9rem 0 0}
+.tree-detail{margin-top:2rem;cursor:default}
+.tree-detail:hover{transform:none}
+@media(max-width:34rem){.tree-viewport{max-height:72vh}.tree-scale{padding:1.4rem 1.2rem 1.8rem}.tnode{width:10.5rem}.tnode.small{width:8.8rem}.tnode.patriarca{width:11.5rem}.couple-link{width:2.2rem}}
+@media(prefers-reduced-motion:reduce){.tnode,.tree ul.ramo{animation:none}.tnode,.tree-controls button{transition:none}}
