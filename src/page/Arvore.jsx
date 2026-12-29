@@ -15,7 +15,7 @@ export default function Arvore() {
           <Reveal key={f.id} delay={i * 50}>
             <button className={`card ${f.falecimento || f.falecida ? 'death' : ''}`} onClick={() => setSel(f)}>
               <h3>{f.nome}</h3>
-              <p>{f.nascimento ? `☆ ${f.nascimento}` : 'Nascimento a confirmar'}{f.falecimento ? ` · ✝ ${f.falecimento}` : ''}</p>
+              <p className="card-dates">{f.nascimento ? `☆ ${f.nascimento}` : 'Nascimento a confirmar'}{f.falecimento ? ` · ✝ ${f.falecimento}` : ''}</p>
             </button>
           </Reveal>
         ))}

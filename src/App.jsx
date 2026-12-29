@@ -35,7 +35,7 @@ export default function App() {
         <Reveal><h2>Identidade visual</h2><p>Cada elemento do brasão guarda um pedaço da história.</p></Reveal>
         <div className="grid">
           {simbolos.map(([t, d], i) => (
-            <Reveal key={t} delay={i * 70}><article className="card"><h3>{t}</h3><p>{d}</p></article></Reveal>
+            <Reveal key={t} delay={i * 70}><article className="card"><h3>{t}</h3><p className="card-text">{d}</p></article></Reveal>
           ))}
         </div>
       </section>
