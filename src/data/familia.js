@@ -231,7 +231,14 @@ export const familia = {
     {
       id: "marcos-alves-ceneme",
       nome: "Marcos Alves Ceneme",
-      conjuge: "Natália Alves Ceneme",
+      // Anderson informou em 29/12/2026 que Marcos não é mais casado
+      // com Natália: ela entra como ex-esposa, nunca como cônjuge atual.
+      conjuge: null,
+      unioes: [
+        { nome: "Glória", rotulo: "Mãe de Talita e Jonathan" },
+        { nome: "Filomena de Jesus da Silva", rotulo: "Mãe de Anderson e Marcelo" },
+        { nome: "Natália Alves Ceneme", rotulo: "Ex-esposa, mãe de Alana", ex: true },
+      ],
       nascimento: "18/08/1959",
       falecimento: null,
       filhos: [
@@ -246,7 +253,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "provado",
       notaQualidade:
-        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo, confirmando a anotação (Filomena). Data de nascimento e sobrenome Ceneme seguem memória do site antigo. Netos constam só como placeholder comentado, por isso null.",
+        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo, confirmando a anotação (Filomena). Filhos separados pelas mães conforme as anotações: Talita e Jonathan (Glória), Anderson e Marcelo (Filomena), Thais (mãe desconhecida) e Alana (Natália). Anderson informou em 29/12/2026 que Marcos não é mais casado com Natália, registrada como ex-esposa. Data de nascimento e sobrenome Ceneme seguem memória do site antigo. Netos constam só como placeholder comentado, por isso null.",
     },
     {
       id: "maria-alves",

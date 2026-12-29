@@ -73,13 +73,16 @@ a{color:var(--azul2);text-decoration:none}
 .tnode.patriarca{width:13rem;border-top-color:var(--azul);background:linear-gradient(180deg,#fff,#f4ecd4)}
 .tnode.death{border-top-color:#8a8f98;opacity:.94}
 .tnode.selecionado{border-color:var(--azul);box-shadow:0 0 0 3px rgba(201,162,39,.45),0 16px 34px rgba(18,58,109,.16)}
-.tnode.destaque{border-color:var(--dourado);box-shadow:0 0 0 3px rgba(201,162,39,.5)}
 .tnode strong{display:block;line-height:1.25;overflow-wrap:anywhere}
 .tnode-papel{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--azul2);margin-bottom:.3rem}
 .tnode-datas{display:block;margin-top:.4rem;font-size:.86rem;color:var(--muted);line-height:1.4}
-.tnode-conjuge{display:block;margin-top:.45rem;font-size:.86rem;color:var(--azul);background:#f0e8d2;border-radius:999px;padding:.22rem .55rem;line-height:1.35}
 .tnode-anotacao{display:block;margin-top:.25rem;font-size:.82rem;color:var(--muted)}
-.tnode-badge{display:inline-block;margin-top:.45rem;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7a5d00;background:#f3d97b;border-radius:999px;padding:.18rem .55rem}
+/* Esposas, ex-esposas e semelhantes: nó próprio ligado à família,
+   borda tracejada para separar de quem nasceu Alves. */
+.tnode.parceiro{width:10.5rem;border-style:dashed;border-top-style:solid;border-top-color:#b8860b;background:#fffaf0}
+.tnode.parceiro.ex{border-top-color:#8a8f98;background:#f4f4f2}
+.tnode.parceiro.desconhecido{border-top-color:#b9bec7;color:var(--muted);background:#fafafa}
+.tnode-botao{font:inherit;color:inherit;cursor:pointer}
 .tnode-main{display:block;width:100%;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:center}
 .tnode-toggle{margin-top:.65rem;font:inherit;font-size:.82rem;font-weight:700;padding:.38rem .75rem;border:1px solid var(--dourado);border-radius:999px;background:#fff8e1;color:#7a5d00;cursor:pointer;transition:background .25s ease,color .25s ease}
 .tnode-toggle:hover{background:var(--dourado);color:#fff}
@@ -90,8 +93,19 @@ a{color:var(--azul2);text-decoration:none}
 .couple-link{position:relative;width:3.2rem;height:2px;background:var(--dourado);flex:none}
 .couple-heart{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fffdf6;color:#b8860b;border:1px solid var(--dourado);border-radius:50%;width:1.7rem;height:1.7rem;display:grid;place-items:center;font-size:.85rem}
 
+/* Dois modos: simples, árvore única da família clicada; avançada, completa. */
+.tree-modos{display:inline-flex;gap:.3rem;margin:1.2rem 0 .4rem;padding:.3rem;border:1px solid #d8cba3;border-radius:999px;background:#fff}
+.tree-modos button{font:inherit;font-weight:700;padding:.5rem 1.4rem;border:0;border-radius:999px;background:none;color:var(--azul);cursor:pointer;transition:background .25s ease,color .25s ease}
+.tree-modos button.ativo{background:var(--azul);color:#fff}
+.tree-nomes{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0 .2rem}
+.tree-nomes button{font:inherit;font-size:.9rem;padding:.4rem .85rem;border:1px solid #d8cba3;border-radius:999px;background:#fff;color:var(--azul);cursor:pointer;transition:background .25s ease,color .25s ease,transform .25s ease}
+.tree-nomes button:hover{transform:translateY(-1px);border-color:var(--dourado)}
+.tree-nomes button.ativo{background:var(--dourado);border-color:var(--dourado);color:#fff}
+.tree-irmaos{line-height:1.9;color:var(--muted)}
+.tree-link-nome{font:inherit;background:none;border:0;padding:0;color:var(--azul2);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.tree-link-nome:hover{color:var(--azul)}
 .tree-legenda{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;color:var(--muted);font-size:.92rem;margin:.9rem 0 0}
 .tree-detail{margin-top:2rem;cursor:default}
 .tree-detail:hover{transform:none}
-@media(max-width:34rem){.tree-viewport{max-height:72vh}.tree-scale{padding:1.4rem 1.2rem 1.8rem}.tnode{width:10.5rem}.tnode.small{width:8.8rem}.tnode.patriarca{width:11.5rem}.couple-link{width:2.2rem}}
+@media(max-width:34rem){.tree-viewport{max-height:72vh}.tree-scale{padding:1.4rem 1.2rem 1.8rem}.tnode{width:10.5rem}.tnode.small{width:8.8rem}.tnode.patriarca{width:11.5rem}.tnode.parceiro{width:9.8rem}.couple-link{width:2.2rem}}
 @media(prefers-reduced-motion:reduce){.tnode,.tree ul.ramo{animation:none}.tnode,.tree-controls button{transition:none}}
