@@ -240,7 +240,7 @@ export const familia = {
         { nome: "Talita", anotacaoEntreParenteses: "Glória" },
         { nome: "Jonathan", anotacaoEntreParenteses: "Glória" },
         { nome: "Anderson", anotacaoEntreParenteses: "Filomena" },
-        { nome: "Marcelo", anotacaoEntreParenteses: "Filomena" },
+        { nome: "Marcelo", anotacaoEntreParenteses: "Filomena", localNascimento: "Campinas, SP" },
         { nome: "Thais Cristina de Alcântara", anotacaoEntreParenteses: "Ivonete Alcântara" },
         { nome: "Alana", anotacaoEntreParenteses: "Natália" },
       ],
@@ -248,7 +248,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "provado",
       notaQualidade:
-        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Tomaz Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo. Anderson confirmou em 31/12/2026: Filomena de Jesus da Silva é a mesma pessoa registrada como Lena nas uniões de Marcos no MyHeritage; no site consta só Filomena de Jesus da Silva. Filhos separados pelas mães conforme as anotações: Talita e Jonathan (Glória), Anderson e Marcelo (Filomena), Thais Cristina de Alcântara (Ivonete Alcântara, mãe identificada por Marcos em 31/12/2026, pessoa distinta de Ivonete Aparecida Alves Costa) e Alana (Natália). Anderson informou em 29/12/2026 que Marcos não é mais casado com Natália, registrada como ex-esposa. Anderson informou em 31/12/2026 que Marcos é Marcos Tomaz Alves e deixou de ser Ceneme ao se separar de Natália. Anderson informou em 31/12/2026 que Heitor é filho de Talita; os demais netos constam só como placeholder comentado.",
+        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Tomaz Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo. Anderson confirmou em 31/12/2026: Filomena de Jesus da Silva é a mesma pessoa registrada como Lena nas uniões de Marcos no MyHeritage; no site consta só Filomena de Jesus da Silva. Filhos separados pelas mães conforme as anotações: Talita e Jonathan (Glória), Anderson e Marcelo (Filomena), Thais Cristina de Alcântara (Ivonete Alcântara, mãe identificada por Marcos em 31/12/2026, pessoa distinta de Ivonete Aparecida Alves Costa) e Alana (Natália). Anderson informou em 29/12/2026 que Marcos não é mais casado com Natália, registrada como ex-esposa. Anderson informou em 31/12/2026 que Marcos é Marcos Tomaz Alves e deixou de ser Ceneme ao se separar de Natália. Anderson informou em 31/12/2026 que Heitor é filho de Talita; os demais netos constam só como placeholder comentado. Local de nascimento de Marcelo Vinicius Tomaz Alves corrigido para Campinas, SP, na árvore de Marcos no MyHeritage, informado em 31/12/2026.",
     },
     {
       id: "marlene-torres-de-azevedo",
@@ -389,7 +389,7 @@ export const familia = {
     {
       id: "daniel-tomaz-alves",
       nome: "Daniel Tomaz Alves",
-      conjuge: null,
+      conjuge: "Janaina",
       nascimento: "22/08/1988",
       localNascimento: "Campinas, SP",
       falecimento: null,
@@ -398,7 +398,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "pista",
       notaQualidade:
-        "Filho de Pompílio e Lourdes, nascimento 22/08/1988 em Campinas, SP, informado por Marcos em 31/12/2026; no site constava 22/08/1990. Marcos informou em 31/12/2026 que Daniel tem uma filha chamada Alice, do relacionamento com Janaina.",
+        "Filho de Pompílio e Lourdes, nascimento 22/08/1988 em Campinas, SP, informado por Marcos em 31/12/2026; no site constava 22/08/1990. Marcos informou em 31/12/2026 que Janaina é esposa de Daniel e que Alice é filha de Daniel com Janaina, somente com o nome.",
     },
   ],
 };
