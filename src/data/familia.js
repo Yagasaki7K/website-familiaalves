@@ -367,7 +367,7 @@ export const familia = {
       id: "andrea-ribeiro-alves-bonfim",
       nome: "Andréa Ribeiro Alves Bonfim",
       conjuge: "Valdir Alves Bonfim",
-      nascimento: null,
+      nascimento: "23/11/1971",
       localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [{ nome: "Davi", anotacaoEntreParenteses: null }],
@@ -375,7 +375,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "Filha de Pompílio e Lourdes. Nascimento xx/xx/xx na fonte, fórmula usa 1959 apenas como pista.",
+        "Filha de Pompílio e Lourdes. Nascimento em 23/11/1971 informado por Marcos em 31/12/2026.",
     },
     {
       id: "daniel-tomaz-alves",

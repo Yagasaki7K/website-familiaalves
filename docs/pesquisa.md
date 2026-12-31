@@ -231,3 +231,4 @@ Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), reco
 - Sepultamento de Pompilio completado na árvore de Marcos como Cemitério Parque das Flores, Campinas, SP.
 - Ana Maria: Marcos informou em 31/12/2026 nascimento em 26/09/1951.
 - Thais: Marcos corrigiu em 31/12/2026 para Thais Cristina de Alcântara, filha de Marcos com Ivonete Alcântara; no site constava só Thais, com mãe desconhecida. Ivonete Alcântara é pessoa distinta de Ivonete Aparecida Alves Costa, irmã de Marcos.
+- Andréa Ribeiro Alves Bonfim: Marcos informou em 31/12/2026 nascimento em 23/11/1971.
