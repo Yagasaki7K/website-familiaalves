@@ -45,13 +45,13 @@ export const familia = {
     pessoa: "Anderson Marlon Tomaz Alves",
     nascimento: "25/05/1997",
     localNascimento: "Maternidade do Hospital Dr. Albert Sabin, Campinas, SP",
-    pai: { nome: "Marcos Alves", naturalidade: "Campinas, SP" },
+    pai: { nome: "Marcos Tomaz Alves", naturalidade: "Campinas, SP" },
     mae: { nome: "Filomena de Jesus da Silva", naturalidade: "São Paulo, SP" },
     avosPaternos: ["Pompílio Alves Filho", "Lourdes Tomaz Alves"],
     avosMaternos: ["Benedito Candido da Silva Filho", "Maria Helena Ocanha da Silva"],
     qualidade: "provado",
     notaQualidade:
-      "Filiação e avós conforme a certidão. A certidão grafa Pompilio sem acento e o pai só como Marcos Alves, sem Ceneme; as grafias do site antigo foram mantidas nos demais campos.",
+      "Filiação e avós conforme a certidão. A certidão grafa Pompilio sem acento e o pai como Marcos Alves; Anderson informou em 31/12/2026 que ele é Marcos Tomaz Alves e não usa Ceneme desde a separação de Natália.",
   },
 
   patriarcas: [
@@ -92,8 +92,22 @@ export const familia = {
     },
   ],
 
-  // Filhos na ordem do relato MyHeritage de Marcos (13 ligados ao casal: Ana Maria, Míriam, João, Raquel, Eliseo, Marcos, Marlene, Marta, Lucas, Pedro, Ester, Ivonete Aparecida e Débora), seguidos dos 3 divergentes do site sem confirmação: Andréa, Daniel e Maria. A ordem visual é a do array; ver docs/pesquisa.md.
+  // Filhos: Maria, primeira filha, seguida da ordem do relato MyHeritage e de Andréa e Daniel. Andréa, Daniel e Ivonete são filhos, sem destaque diferente no site (Anderson, 31/12/2026).
   filhos: [
+    {
+      id: "maria-tomaz-alves",
+      nome: "Maria Tomaz Alves",
+      conjuge: null,
+      nascimento: null,
+      falecimento: null,
+      falecida: true,
+      filhos: null,
+      netos: null,
+      bisnetos: null,
+      qualidade: "memória",
+      notaQualidade:
+        "Primeira filha de Pompílio e Lourdes, faleceu antes de completar um ano; Marcos informou em 31/12/2026 que não tem as datas dela.",
+    },
     {
       id: "ana-maria-rodrigues-de-paula",
       nome: "Ana Maria Rodrigues de Paula",
@@ -142,9 +156,9 @@ export const familia = {
       id: "joao-alves",
       nome: "João Alves",
       conjuge: "Eliete Alves",
-      nascimento: "05/06/1955",
+      nascimento: "05/06/1954",
       falecimento: "14/09/2015",
-      idadeAoFalecerRegistrada: "60 anos",
+      idadeAoFalecerRegistrada: "61 anos",
       filhos: [
         { nome: "Rodrigo", anotacaoEntreParenteses: "Oyama" },
         { nome: "Fabiana", anotacaoEntreParenteses: "Oyama" },
@@ -156,7 +170,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "Divergência: site registra 05/06/1955 a 14/09/2015; relato da árvore de Marcos no MyHeritage registra 1954-2015. Marcado como falecido na lista (classe death). O neto consta como \"xx (Rodrigo)\": nome ausente (null), apenas a anotação entre parênteses é pista.",
+        "Marcos confirmou em 31/12/2026: João nasceu em 05/06/1954. Marcado como falecido na lista (classe death). O neto consta como \"xx (Rodrigo)\": nome ausente (null), apenas a anotação entre parênteses é pista.",
     },
     {
       id: "raquel-alves-dos-santos",
@@ -188,14 +202,14 @@ export const familia = {
         "Cônjuge, filhos e netos constam só como placeholders comentados na fonte, por isso null.",
     },
     {
-      id: "marcos-alves-ceneme",
-      nome: "Marcos Alves Ceneme",
+      id: "marcos-tomaz-alves",
+      nome: "Marcos Tomaz Alves",
       // Anderson informou em 29/12/2026 que Marcos não é mais casado
       // com Natália: ela entra como ex-esposa, nunca como cônjuge atual.
       conjuge: null,
       unioes: [
         { nome: "Glória", rotulo: "Mãe de Talita e Jonathan" },
-        { nome: "Filomena de Jesus da Silva (Lena)", rotulo: "Mãe de Anderson e Marcelo" },
+        { nome: "Filomena de Jesus da Silva", rotulo: "Mãe de Anderson e Marcelo" },
         { nome: "Natália Alves Ceneme", rotulo: "Ex-esposa, mãe de Alana", ex: true },
       ],
       nascimento: "18/08/1959",
@@ -203,8 +217,8 @@ export const familia = {
       filhos: [
         { nome: "Talita", anotacaoEntreParenteses: "Glória" },
         { nome: "Jonathan", anotacaoEntreParenteses: "Glória" },
-        { nome: "Anderson", anotacaoEntreParenteses: "Filomena (Lena)" },
-        { nome: "Marcelo", anotacaoEntreParenteses: "Filomena (Lena)" },
+        { nome: "Anderson", anotacaoEntreParenteses: "Filomena" },
+        { nome: "Marcelo", anotacaoEntreParenteses: "Filomena" },
         { nome: "Thais", anotacaoEntreParenteses: "Desconhecida" },
         { nome: "Alana", anotacaoEntreParenteses: "Natália" },
       ],
@@ -212,12 +226,12 @@ export const familia = {
       bisnetos: null,
       qualidade: "provado",
       notaQualidade:
-        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo. Anderson confirmou em 31/12/2026: Filomena é a Lena das uniões de Marcos no MyHeritage, mesma pessoa, unificada aqui. Filhos separados pelas mães conforme as anotações: Talita e Jonathan (Glória), Anderson e Marcelo (Filomena), Thais (mãe desconhecida) e Alana (Natália). Anderson informou em 29/12/2026 que Marcos não é mais casado com Natália, registrada como ex-esposa. Data de nascimento e sobrenome Ceneme seguem memória do site antigo. Netos constam só como placeholder comentado, por isso null.",
+        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Tomaz Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo. Anderson confirmou em 31/12/2026: Filomena de Jesus da Silva é a mesma pessoa registrada como Lena nas uniões de Marcos no MyHeritage; no site consta só Filomena de Jesus da Silva. Filhos separados pelas mães conforme as anotações: Talita e Jonathan (Glória), Anderson e Marcelo (Filomena), Thais (mãe desconhecida) e Alana (Natália). Anderson informou em 29/12/2026 que Marcos não é mais casado com Natália, registrada como ex-esposa. Anderson informou em 31/12/2026 que Marcos é Marcos Tomaz Alves e deixou de ser Ceneme ao se separar de Natália. Netos constam só como placeholder comentado, por isso null.",
     },
     {
       id: "marlene-torres-de-azevedo",
       nome: "Marlene Torres de Azevedo",
-      conjuge: "Cecílio Torres de Azevedo",
+      conjuge: "Cacílio Torres de Azevedo",
       conjugeFalecido: true,
       nascimento: "02/09/1960",
       falecimento: null,
@@ -234,7 +248,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "Cônjuge Cecílio no site, Cacilio (1956-2006) no relato MyHeritage. Mato Grosso: Kacilene nasceu em Cuiabá em 1988 e Kacia em Tangará da Serra em 1993; Nilo Torres faleceu em Tangará da Serra em 1995 (relato MyHeritage).",
+        "Marcos confirmou em 31/12/2026: o marido de Marlene é Cacílio (1956-2006 no relato MyHeritage). Mato Grosso: Kacilene nasceu em Cuiabá em 1988 e Kacia em Tangará da Serra em 1993; Nilo Torres faleceu em Tangará da Serra em 1995 (relato MyHeritage).",
     },
     {
       id: "marta-alves-wally",
@@ -340,7 +354,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "DIVERGENTE, sem confirmar: consta entre os 16 filhos no site, mas não está ligada ao casal na árvore de Marcos no MyHeritage (13 filhos ligados). Pode ser filha do casal, de outra geração ou registro duplicado; aguardando confirmação de Marcos. Nascimento xx/xx/xx, fórmula usa 1959 apenas como pista.",
+        "Filha de Pompílio e Lourdes. Nascimento xx/xx/xx na fonte, fórmula usa 1959 apenas como pista.",
     },
     {
       id: "daniel-tomaz-alves",
@@ -353,21 +367,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "pista",
       notaQualidade:
-        "DIVERGENTE, sem confirmar: consta entre os 16 filhos no site (nascimento 22/08/1990), mas não está ligado ao casal na árvore de Marcos no MyHeritage (13 filhos ligados). Pode ser de outra geração ou registro duplicado; aguardando confirmação de Marcos.",
-    },
-    {
-      id: "maria-alves",
-      nome: "Maria Alves",
-      conjuge: null,
-      nascimento: null,
-      falecimento: null,
-      falecida: true,
-      filhos: null,
-      netos: null,
-      bisnetos: null,
-      qualidade: "pista",
-      notaQualidade:
-        "DIVERGENTE, sem confirmar: consta entre os 16 filhos no site, marcada como falecida sem datas, mas não está ligada ao casal na árvore de Marcos no MyHeritage (13 filhos ligados). Pode ser filha do casal, de outra geração ou registro duplicado; aguardando confirmação de Marcos.",
+        "Filho de Pompílio e Lourdes, nascimento 22/08/1990 conforme site.",
     },
   ],
 };
