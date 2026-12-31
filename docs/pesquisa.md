@@ -216,7 +216,7 @@ Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), reco
 - Filhos ligados ao casal (13, nesta ordem): Ana Maria (1951), Míriam (1952), João (1954-2015), Raquel (1955), Eliseo (1958), Marcos (1959), Marlene (02/09/1960), Marta (1961), Lucas (1963), Pedro (1967), Ester (1970), Ivonete Aparecida (1970) e Débora (22/05/1972).
 - Marcos confirmou em 31/12/2026: Maria Tomaz Alves é a primeira filha do casal e faleceu antes de completar um ano, sem datas. Andréa, Daniel e Ivonete são filhos, sem destaque diferente no site (Anderson, 31/12/2026).
 - João: Marcos confirmou nascimento em 05/06/1954. Ester e Ivonete ambas em 1970 nos dois lugares.
-- Filomena é Lena: Anderson confirmou em 31/12/2026 que Filomena de Jesus da Silva é a Lena das uniões de Marcos no MyHeritage; no site consta só Filomena de Jesus da Silva, sem Lena entre parênteses. Uniões relatadas: Glória, Filomena de Jesus da Silva, Ivonete e Natália; Ivonete segue sem confirmação no site.
+- Filomena é Lena: Anderson confirmou em 31/12/2026 que Filomena de Jesus da Silva é a Lena das uniões de Marcos no MyHeritage; no site consta só Filomena de Jesus da Silva, sem Lena entre parênteses. Uniões relatadas: Glória, Filomena de Jesus da Silva, Ivonete Alcântara (mãe de Thais Cristina de Alcântara, confirmada por Marcos em 31/12/2026) e Natália.
 - Mato Grosso (sem registro de mudança com data): Kacilene nasceu em Cuiabá em 1988 e Kacia em Tangará da Serra em 1993, filhas de Marlene; Nicoly nasceu em Cuiabá em 1995 e Valentina, filha dela, em Cuiabá em 2017; João Gabriel Torres nasceu em Cuiabá em 2001; Nilo Torres faleceu em Tangará da Serra em 1995.
 - Marlene: Marcos confirmou que o marido é Cacílio (1956-2006 no MyHeritage); filhos Kacilene, Kamila, Kacia e Kalebe. Ana Maria com Wantuil e Fernanda, Juliana e Santiago.
 - Mídia: 90 itens na conta de Marcos, maioria retratos, incluindo Pompilio e Lourdes idosos; nada baixado.
@@ -229,3 +229,5 @@ Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), reco
 - Todos os 16 filhos de Pompilio e Lourdes nasceram em Campinas, SP, informado por Marcos em 31/12/2026; local preenchido ou corrigido em 11 perfis da árvore dele no MyHeritage (Ana Maria, Míriam, Eliseo, Marta, Pedro, Ester, Ivonete, Débora, Maria, Andréa e Daniel), os outros 5 já constavam Campinas.
 - Daniel Tomaz Alves: nascimento 22/08/1988, em Campinas, SP, informado por Marcos em 31/12/2026; no site constava 22/08/1990.
 - Sepultamento de Pompilio completado na árvore de Marcos como Cemitério Parque das Flores, Campinas, SP.
+- Ana Maria: Marcos informou em 31/12/2026 nascimento em 26/09/1951.
+- Thais: Marcos corrigiu em 31/12/2026 para Thais Cristina de Alcântara, filha de Marcos com Ivonete Alcântara; no site constava só Thais, com mãe desconhecida. Ivonete Alcântara é pessoa distinta de Ivonete Aparecida Alves Costa, irmã de Marcos.

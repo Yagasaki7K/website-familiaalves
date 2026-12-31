@@ -118,7 +118,7 @@ export const familia = {
       id: "ana-maria-rodrigues-de-paula",
       nome: "Ana Maria Rodrigues de Paula",
       conjuge: "Wantuil Rodrigues de Paula",
-      nascimento: "1951",
+      nascimento: "26/09/1951",
       localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
@@ -133,7 +133,7 @@ export const familia = {
       bisnetos: [{ nome: "Valentina", anotacaoEntreParenteses: "Nicoly" }],
       qualidade: "memória",
       notaQualidade:
-        "Ano de nascimento 1951 conforme relato da árvore de Marcos no MyHeritage. Mato Grosso: Nicoly nasceu em Cuiabá em 1995 e Valentina, filha dela, também em Cuiabá em 2017; João Gabriel Torres nasceu em Cuiabá em 2001 (relato MyHeritage).",
+        "Nascimento em 26/09/1951 informado por Marcos em 31/12/2026. Mato Grosso: Nicoly nasceu em Cuiabá em 1995 e Valentina, filha dela, também em Cuiabá em 2017; João Gabriel Torres nasceu em Cuiabá em 2001 (relato MyHeritage).",
     },
     {
       id: "miriam-faria",
@@ -221,6 +221,7 @@ export const familia = {
       unioes: [
         { nome: "Glória", rotulo: "Mãe de Talita e Jonathan" },
         { nome: "Filomena de Jesus da Silva", rotulo: "Mãe de Anderson e Marcelo" },
+        { nome: "Ivonete Alcântara", rotulo: "Mãe de Thais Cristina de Alcântara" },
         { nome: "Natália Alves Ceneme", rotulo: "Ex-esposa, mãe de Alana", ex: true },
       ],
       nascimento: "18/08/1959",
@@ -231,14 +232,14 @@ export const familia = {
         { nome: "Jonathan", anotacaoEntreParenteses: "Glória" },
         { nome: "Anderson", anotacaoEntreParenteses: "Filomena" },
         { nome: "Marcelo", anotacaoEntreParenteses: "Filomena" },
-        { nome: "Thais", anotacaoEntreParenteses: "Desconhecida" },
+        { nome: "Thais Cristina de Alcântara", anotacaoEntreParenteses: "Ivonete Alcântara" },
         { nome: "Alana", anotacaoEntreParenteses: "Natália" },
       ],
       netos: [{ nome: "Heitor", anotacaoEntreParenteses: "Talita" }],
       bisnetos: null,
       qualidade: "provado",
       notaQualidade:
-        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Tomaz Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo. Anderson confirmou em 31/12/2026: Filomena de Jesus da Silva é a mesma pessoa registrada como Lena nas uniões de Marcos no MyHeritage; no site consta só Filomena de Jesus da Silva. Filhos separados pelas mães conforme as anotações: Talita e Jonathan (Glória), Anderson e Marcelo (Filomena), Thais (mãe desconhecida) e Alana (Natália). Anderson informou em 29/12/2026 que Marcos não é mais casado com Natália, registrada como ex-esposa. Anderson informou em 31/12/2026 que Marcos é Marcos Tomaz Alves e deixou de ser Ceneme ao se separar de Natália. Anderson informou em 31/12/2026 que Heitor é filho de Talita; os demais netos constam só como placeholder comentado.",
+        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Tomaz Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo. Anderson confirmou em 31/12/2026: Filomena de Jesus da Silva é a mesma pessoa registrada como Lena nas uniões de Marcos no MyHeritage; no site consta só Filomena de Jesus da Silva. Filhos separados pelas mães conforme as anotações: Talita e Jonathan (Glória), Anderson e Marcelo (Filomena), Thais Cristina de Alcântara (Ivonete Alcântara, mãe identificada por Marcos em 31/12/2026, pessoa distinta de Ivonete Aparecida Alves Costa) e Alana (Natália). Anderson informou em 29/12/2026 que Marcos não é mais casado com Natália, registrada como ex-esposa. Anderson informou em 31/12/2026 que Marcos é Marcos Tomaz Alves e deixou de ser Ceneme ao se separar de Natália. Anderson informou em 31/12/2026 que Heitor é filho de Talita; os demais netos constam só como placeholder comentado.",
     },
     {
       id: "marlene-torres-de-azevedo",
