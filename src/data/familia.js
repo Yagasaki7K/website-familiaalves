@@ -61,6 +61,7 @@ export const familia = {
       papel: "Patriarca",
       conjuge: "Lourdes Tomaz Alves",
       casamento: "05/01/1950",
+      localCasamento: "Mogi Mirim, SP",
       nascimento: "24/08/1924",
       localNascimento: "Anchieta, BA",
       falecimento: "13/07/2024",
@@ -68,13 +69,13 @@ export const familia = {
       sepultamento: "Cemitério Parque das Flores",
       observacoesRegistradas: [
         "Nasceu em Anchieta, BA, faleceu em Campinas aos 99 anos e foi sepultado no Cemitério Parque das Flores (relato da árvore de Marcos no MyHeritage). Pais não constam.",
-        "Casamento com Lourdes Tomaz Alves em 05/01/1950, informado por Marcos em 31/12/2026; local não consta.",
+        "Casamento com Lourdes Tomaz Alves em 05/01/1950, em Mogi Mirim, SP, informado por Marcos em 31/12/2026.",
         "Representado como Rei no brasão da Família Alves (App.jsx).",
         "Bombeiro, sua principal profissão, segundo o texto do brasão (App.jsx).",
       ],
       qualidade: "provado",
       notaQualidade:
-        "Nome e vínculo de avô paterno de Anderson provados pela certidão de nascimento dele. Datas, Anchieta/BA, Campinas e sepultamento são relato da árvore de Marcos no MyHeritage, sem documento conferido. Casamento em 05/01/1950 informado por Marcos em 31/12/2026. Profissão e brasão seguem memória do site antigo.",
+        "Nome e vínculo de avô paterno de Anderson provados pela certidão de nascimento dele. Datas, Anchieta/BA, Campinas e sepultamento são relato da árvore de Marcos no MyHeritage, sem documento conferido. Casamento em 05/01/1950, em Mogi Mirim, SP, informado por Marcos em 31/12/2026. Profissão e brasão seguem memória do site antigo.",
     },
     {
       id: "lourdes-tomaz-alves",
@@ -82,16 +83,17 @@ export const familia = {
       papel: "Matriarca",
       conjuge: "Pompílio Alves Filho",
       casamento: "05/01/1950",
+      localCasamento: "Mogi Mirim, SP",
       nascimento: "05/06/1929",
       falecimento: "30/04/2014",
       observacoesRegistradas: [
-        "Faleceu aos 84 anos; local de nascimento, local de falecimento, sepultamento e pais não constam (relato da árvore de Marcos no MyHeritage). Casamento com Pompílio em 05/01/1950, informado por Marcos em 31/12/2026; local do casamento não consta.",
+        "Faleceu aos 84 anos; local de nascimento, local de falecimento, sepultamento e pais não constam (relato da árvore de Marcos no MyHeritage). Casamento com Pompílio em 05/01/1950, em Mogi Mirim, SP, informado por Marcos em 31/12/2026.",
         "Representada como Rainha no brasão da Família Alves (App.jsx).",
         "Frase atribuída a ela no texto do brasão: Ebenézer (אבנעזר), \"Até aqui nos ajudou o Senhor\" (App.jsx).",
       ],
       qualidade: "provado",
       notaQualidade:
-        "Nome e vínculo de avó paterna de Anderson provados pela certidão de nascimento dele. Datas são relato da árvore de Marcos no MyHeritage, sem documento conferido. Casamento em 05/01/1950 informado por Marcos em 31/12/2026. Frase Ebenézer e brasão seguem memória do site antigo.",
+        "Nome e vínculo de avó paterna de Anderson provados pela certidão de nascimento dele. Datas são relato da árvore de Marcos no MyHeritage, sem documento conferido. Casamento em 05/01/1950, em Mogi Mirim, SP, informado por Marcos em 31/12/2026. Frase Ebenézer e brasão seguem memória do site antigo.",
     },
   ],
 
@@ -133,7 +135,7 @@ export const familia = {
     },
     {
       id: "miriam-faria",
-      nome: "Miriam Faria",
+      nome: "Miriam Alves",
       conjuge: "Adalberto Borges Faria",
       nascimento: "26/10/1952",
       falecimento: null,
@@ -153,7 +155,7 @@ export const familia = {
       ],
       bisnetos: null,
       qualidade: "memória",
-      notaQualidade: "Dados conforme registrados no site antigo, sem documento na fonte.",
+      notaQualidade: "Marcos informou em 31/12/2026 que ela usa somente Miriam Alves. Demais dados conforme registrados no site antigo, sem documento na fonte.",
     },
     {
       id: "joao-alves",

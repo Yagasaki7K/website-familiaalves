@@ -212,7 +212,7 @@ Depois da conversa, trazer o áudio, as anotações ou só o resumo. Cada afirma
 Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), recolhido pelo Assistente com aprovação de Marcos, somente leitura, nada alterado lá. Sem documento conferido; tratar como relato, não fato provado.
 
 - Pompilio Alves Filho: 24/08/1924, Anchieta/BA - 13/07/2024, Campinas, 99 anos, sepultamento no Cemitério Parque das Flores. Pais não constam.
-- Lourdes Tomaz Alves: 05/06/1929 - 30/04/2014, 84 anos. Local de nascimento, local de falecimento, sepultamento e pais não constam. Casamento: 05/01/1950, informado por Marcos em 31/12/2026; local não consta.
+- Lourdes Tomaz Alves: 05/06/1929 - 30/04/2014, 84 anos. Local de nascimento, local de falecimento, sepultamento e pais não constam. Casamento: 05/01/1950, em Mogi Mirim, SP, informado por Marcos em 31/12/2026; cartório ou igreja não consta.
 - Filhos ligados ao casal (13, nesta ordem): Ana Maria (1951), Míriam (1952), João (1954-2015), Raquel (1955), Eliseo (1958), Marcos (1959), Marlene (02/09/1960), Marta (1961), Lucas (1963), Pedro (1967), Ester (1970), Ivonete Aparecida (1970) e Débora (22/05/1972).
 - Marcos confirmou em 31/12/2026: Maria Tomaz Alves é a primeira filha do casal e faleceu antes de completar um ano, sem datas. Andréa, Daniel e Ivonete são filhos, sem destaque diferente no site (Anderson, 31/12/2026).
 - João: Marcos confirmou nascimento em 05/06/1954. Ester e Ivonete ambas em 1970 nos dois lugares.
@@ -222,3 +222,4 @@ Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), reco
 - Mídia: 90 itens na conta de Marcos, maioria retratos, incluindo Pompilio e Lourdes idosos; nada baixado.
 
 - Marcos Tomaz Alves: Anderson informou em 31/12/2026 que Marcos Alves é Marcos Tomaz Alves e deixou de ser Ceneme ao se separar de Natália.
+- Miriam: Marcos informou em 31/12/2026 que ela usa somente Miriam Alves; no site consta Miriam Alves.

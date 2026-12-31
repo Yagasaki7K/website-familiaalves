@@ -110,11 +110,18 @@ function contarDescendentes(filho) {
   return (filho.filhos?.length || 0) + (filho.netos?.length || 0) + (filho.bisnetos?.length || 0)
 }
 
-function datas(pessoa) {
+// Estrela (nascimento) e cruz (falecimento), cada um em sua linha.
+function Datas({ pessoa }) {
   const partes = [pessoa.nascimento ? `☆ ${pessoa.nascimento}` : 'Nascimento a confirmar']
   if (pessoa.falecimento) partes.push(`✝ ${pessoa.falecimento}`)
   else if (pessoa.falecida) partes.push('✝ data a confirmar')
-  return partes.join(' · ')
+  return (
+    <span className="tnode-datas">
+      {partes.map((parte) => (
+        <span key={parte} style={{ display: 'block' }}>{parte}</span>
+      ))}
+    </span>
+  )
 }
 
 // Nó de descendente: todos iguais, ninguém tem destaque na árvore.
@@ -210,7 +217,7 @@ function NoPatriarcas({ patriarcas, aoClicar }) {
           >
             <span className="tnode-papel">{p.papel}</span>
             <strong>{p.nome}</strong>
-            <span className="tnode-datas">{datas(p)}</span>
+            <Datas pessoa={p} />
           </button>
         </div>
       ))}
@@ -228,7 +235,7 @@ function NoFilho({ filho, indice, selecionado, aoClicar, aberto, aoAlternarRamo 
     >
       <button type="button" className="tnode-main" onClick={() => aoClicar(filho)}>
         <strong>{filho.nome}</strong>
-        <span className="tnode-datas">{datas(filho)}</span>
+        <Datas pessoa={filho} />
       </button>
       {aoAlternarRamo && (total > 0 || grupos.length > 0) && (
         <button
