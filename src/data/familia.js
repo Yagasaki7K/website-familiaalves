@@ -85,15 +85,18 @@ export const familia = {
       casamento: "05/01/1950",
       localCasamento: "Mogi Mirim, SP",
       nascimento: "05/06/1929",
+      localNascimento: "Itapira, SP",
       falecimento: "30/04/2014",
+      localFalecimento: "Campinas, SP",
+      sepultamento: "Cemitério Parque das Flores, Campinas, SP",
       observacoesRegistradas: [
-        "Faleceu aos 84 anos; local de nascimento, local de falecimento, sepultamento e pais não constam (relato da árvore de Marcos no MyHeritage). Casamento com Pompílio em 05/01/1950, em Mogi Mirim, SP, informado por Marcos em 31/12/2026.",
+        "Nasceu em Itapira, SP, faleceu em Campinas, SP, aos 84 anos e foi sepultada no Cemitério Parque das Flores, Campinas, SP (árvore de Marcos no MyHeritage, informado em 31/12/2026). Pais não constam. Casamento com Pompílio em 05/01/1950, em Mogi Mirim, SP, informado por Marcos em 31/12/2026.",
         "Representada como Rainha no brasão da Família Alves (App.jsx).",
         "Frase atribuída a ela no texto do brasão: Ebenézer (אבנעזר), \"Até aqui nos ajudou o Senhor\" (App.jsx).",
       ],
       qualidade: "provado",
       notaQualidade:
-        "Nome e vínculo de avó paterna de Anderson provados pela certidão de nascimento dele. Datas são relato da árvore de Marcos no MyHeritage, sem documento conferido. Casamento em 05/01/1950, em Mogi Mirim, SP, informado por Marcos em 31/12/2026. Frase Ebenézer e brasão seguem memória do site antigo.",
+        "Nome e vínculo de avó paterna de Anderson provados pela certidão de nascimento dele. Datas, Itapira/SP, Campinas/SP e sepultamento são relato da árvore de Marcos no MyHeritage, sem documento conferido. Casamento em 05/01/1950, em Mogi Mirim, SP, informado por Marcos em 31/12/2026. Frase Ebenézer e brasão seguem memória do site antigo.",
     },
   ],
 
@@ -167,6 +170,8 @@ export const familia = {
       nascimento: "05/06/1954",
       localNascimento: "Campinas, SP",
       falecimento: "14/09/2015",
+      localFalecimento: "Campinas, SP",
+      sepultamento: "Cemitério Parque das Flores, Campinas, SP",
       idadeAoFalecerRegistrada: "61 anos",
       filhos: [
         { nome: "Rodrigo", anotacaoEntreParenteses: "Oyama" },
@@ -182,7 +187,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "Marcos confirmou em 31/12/2026: João nasceu em 05/06/1954. Marcado como falecido na lista (classe death). Marcos informou em 31/12/2026 que Rodrigo, filho de Oyama, tem duas filhas, Ana Flávia e Clara; no site constava um descendente sem nome ligado a Rodrigo.",
+        "Marcos confirmou em 31/12/2026: João nasceu em 05/06/1954, faleceu em Campinas, SP, em 14/09/2015 e foi sepultado no Cemitério Parque das Flores, Campinas, SP. Marcado como falecido na lista (classe death). Marcos informou em 31/12/2026 que Rodrigo, filho de Oyama, tem duas filhas, Ana Flávia e Clara; no site constava um descendente sem nome ligado a Rodrigo.",
     },
     {
       id: "raquel-alves-dos-santos",
