@@ -60,6 +60,7 @@ export const familia = {
       nome: "Pompílio Alves Filho",
       papel: "Patriarca",
       conjuge: "Lourdes Tomaz Alves",
+      casamento: "05/01/1950",
       nascimento: "24/08/1924",
       localNascimento: "Anchieta, BA",
       falecimento: "13/07/2024",
@@ -67,28 +68,30 @@ export const familia = {
       sepultamento: "Cemitério Parque das Flores",
       observacoesRegistradas: [
         "Nasceu em Anchieta, BA, faleceu em Campinas aos 99 anos e foi sepultado no Cemitério Parque das Flores (relato da árvore de Marcos no MyHeritage). Pais não constam.",
+        "Casamento com Lourdes Tomaz Alves em 05/01/1950, informado por Marcos em 31/12/2026; local não consta.",
         "Representado como Rei no brasão da Família Alves (App.jsx).",
         "Bombeiro, sua principal profissão, segundo o texto do brasão (App.jsx).",
       ],
       qualidade: "provado",
       notaQualidade:
-        "Nome e vínculo de avô paterno de Anderson provados pela certidão de nascimento dele. Datas, Anchieta/BA, Campinas e sepultamento são relato da árvore de Marcos no MyHeritage, sem documento conferido. Profissão e brasão seguem memória do site antigo.",
+        "Nome e vínculo de avô paterno de Anderson provados pela certidão de nascimento dele. Datas, Anchieta/BA, Campinas e sepultamento são relato da árvore de Marcos no MyHeritage, sem documento conferido. Casamento em 05/01/1950 informado por Marcos em 31/12/2026. Profissão e brasão seguem memória do site antigo.",
     },
     {
       id: "lourdes-tomaz-alves",
       nome: "Lourdes Tomaz Alves",
       papel: "Matriarca",
       conjuge: "Pompílio Alves Filho",
+      casamento: "05/01/1950",
       nascimento: "05/06/1929",
       falecimento: "30/04/2014",
       observacoesRegistradas: [
-        "Faleceu aos 84 anos; local de nascimento, local de falecimento, sepultamento e pais não constam (relato da árvore de Marcos no MyHeritage). Data e local do casamento também não constam.",
+        "Faleceu aos 84 anos; local de nascimento, local de falecimento, sepultamento e pais não constam (relato da árvore de Marcos no MyHeritage). Casamento com Pompílio em 05/01/1950, informado por Marcos em 31/12/2026; local do casamento não consta.",
         "Representada como Rainha no brasão da Família Alves (App.jsx).",
         "Frase atribuída a ela no texto do brasão: Ebenézer (אבנעזר), \"Até aqui nos ajudou o Senhor\" (App.jsx).",
       ],
       qualidade: "provado",
       notaQualidade:
-        "Nome e vínculo de avó paterna de Anderson provados pela certidão de nascimento dele. Datas são relato da árvore de Marcos no MyHeritage, sem documento conferido. Frase Ebenézer e brasão seguem memória do site antigo.",
+        "Nome e vínculo de avó paterna de Anderson provados pela certidão de nascimento dele. Datas são relato da árvore de Marcos no MyHeritage, sem documento conferido. Casamento em 05/01/1950 informado por Marcos em 31/12/2026. Frase Ebenézer e brasão seguem memória do site antigo.",
     },
   ],
 
