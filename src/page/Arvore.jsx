@@ -521,7 +521,6 @@ export default function Arvore() {
             ))}
             {nomes(detalhe.netos) && <p><strong>Netos:</strong> {nomes(detalhe.netos)}</p>}
             {nomes(detalhe.bisnetos) && <p><strong>Bisnetos:</strong> {nomes(detalhe.bisnetos)}</p>}
-            <p><em>Qualidade do dado: {detalhe.qualidade}. {detalhe.notaQualidade || ''}</em></p>
             {modo === 'avancada' && (
               <button type="button" className="tnode-toggle" onClick={() => verNoSimples(detalhe)}>
                 Ver família de {detalhe.nome} no modo simples
