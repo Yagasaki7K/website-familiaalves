@@ -506,6 +506,9 @@ export default function Arvore() {
         <Reveal>
           <section className="card tree-detail">
             <h2>{detalhe.nome}</h2>
+            {detalhe.localNascimento && (
+              <p><strong>Nascimento:</strong> {detalhe.nascimento ? `${detalhe.nascimento}, ` : ''}{detalhe.localNascimento}</p>
+            )}
             {gruposPorOutroGenitor(detalhe).map((grupo) => (
               <p key={grupo.chave}>
                 <strong>{grupo.parceiro}</strong>

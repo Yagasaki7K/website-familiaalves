@@ -97,13 +97,14 @@ export const familia = {
     },
   ],
 
-  // Filhos: Maria, primeira filha, seguida da ordem do relato MyHeritage e de Andréa e Daniel. Andréa, Daniel e Ivonete são filhos, sem destaque diferente no site (Anderson, 31/12/2026).
+  // Filhos: Maria, primeira filha, seguida da ordem do relato MyHeritage e de Andréa e Daniel. Andréa, Daniel e Ivonete são filhos, sem destaque diferente no site (Anderson, 31/12/2026). Todos os 16 nasceram em Campinas, SP (Marcos, 31/12/2026).
   filhos: [
     {
       id: "maria-tomaz-alves",
       nome: "Maria Tomaz Alves",
       conjuge: null,
       nascimento: null,
+      localNascimento: "Campinas, SP",
       falecimento: null,
       falecida: true,
       filhos: null,
@@ -118,6 +119,7 @@ export const familia = {
       nome: "Ana Maria Rodrigues de Paula",
       conjuge: "Wantuil Rodrigues de Paula",
       nascimento: "1951",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
         { nome: "Fernanda", anotacaoEntreParenteses: null },
@@ -138,6 +140,7 @@ export const familia = {
       nome: "Miriam Alves",
       conjuge: "Adalberto Borges Faria",
       nascimento: "26/10/1952",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
         { nome: "Abner", anotacaoEntreParenteses: null },
@@ -162,6 +165,7 @@ export const familia = {
       nome: "João Alves",
       conjuge: "Eliete Alves",
       nascimento: "05/06/1954",
+      localNascimento: "Campinas, SP",
       falecimento: "14/09/2015",
       idadeAoFalecerRegistrada: "61 anos",
       filhos: [
@@ -182,6 +186,7 @@ export const familia = {
       nome: "Raquel Alves",
       conjuge: null,
       nascimento: "11/11/1955",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
         { nome: "André", anotacaoEntreParenteses: "Célio" },
@@ -198,6 +203,7 @@ export const familia = {
       nome: "Eliseo Alves",
       conjuge: null,
       nascimento: "05/05/1958",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: null,
       netos: null,
@@ -218,6 +224,7 @@ export const familia = {
         { nome: "Natália Alves Ceneme", rotulo: "Ex-esposa, mãe de Alana", ex: true },
       ],
       nascimento: "18/08/1959",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
         { nome: "Talita", anotacaoEntreParenteses: "Glória" },
@@ -239,6 +246,7 @@ export const familia = {
       conjuge: "Cacílio Torres de Azevedo",
       conjugeFalecido: true,
       nascimento: "02/09/1960",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
         { nome: "Kacilene", anotacaoEntreParenteses: null },
@@ -260,6 +268,7 @@ export const familia = {
       nome: "Marta Alves Wially",
       conjuge: "Wandir Wially Junior",
       nascimento: "02/09/1961",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [{ nome: "Priscila", anotacaoEntreParenteses: null }],
       netos: null,
@@ -273,6 +282,7 @@ export const familia = {
       nome: "Lucas Alves",
       conjuge: null,
       nascimento: "17/07/1963",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: null,
       netos: null,
@@ -286,6 +296,7 @@ export const familia = {
       nome: "Pedro Tomaz Alves",
       conjuge: "Josanay Alves",
       nascimento: "23/09/1967",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
         { nome: "Melissa", anotacaoEntreParenteses: null },
@@ -305,6 +316,7 @@ export const familia = {
       nome: "Ester Alves Lemos",
       conjuge: "Geraldo Lemos",
       nascimento: "12/01/1970",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
         { nome: "Christovão", anotacaoEntreParenteses: null },
@@ -323,6 +335,7 @@ export const familia = {
       nomeNaLista: "Ivonete Alves",
       conjuge: "Alfredo Alves Costa",
       nascimento: "15/07/1970",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
         { nome: "Arthur", anotacaoEntreParenteses: null },
@@ -340,6 +353,7 @@ export const familia = {
       nome: "Débora Alves",
       conjuge: null,
       nascimento: "22/05/1972",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: null,
       netos: null,
@@ -353,6 +367,7 @@ export const familia = {
       nome: "Andréa Ribeiro Alves Bonfim",
       conjuge: "Valdir Alves Bonfim",
       nascimento: null,
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [{ nome: "Davi", anotacaoEntreParenteses: null }],
       netos: null,
@@ -365,14 +380,15 @@ export const familia = {
       id: "daniel-tomaz-alves",
       nome: "Daniel Tomaz Alves",
       conjuge: null,
-      nascimento: "22/08/1990",
+      nascimento: "22/08/1988",
+      localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: null,
       netos: null,
       bisnetos: null,
       qualidade: "pista",
       notaQualidade:
-        "Filho de Pompílio e Lourdes, nascimento 22/08/1990 conforme site.",
+        "Filho de Pompílio e Lourdes, nascimento 22/08/1988 em Campinas, SP, informado por Marcos em 31/12/2026; no site constava 22/08/1990.",
     },
   ],
 };

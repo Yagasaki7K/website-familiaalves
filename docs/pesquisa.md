@@ -226,3 +226,6 @@ Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), reco
 - Raquel: Marcos informou em 31/12/2026 que ela usa somente Raquel Alves; no site consta Raquel Alves.
 - Marta: Marcos corrigiu em 31/12/2026 a grafia para Marta Alves Wially, igual à do cônjuge; no site antigo constava Marta Alves Wally.
 - Heitor: Anderson informou em 31/12/2026 que Heitor é filho de Talita; registrado como neto de Marcos, ligado a Talita, sem outros dados.
+- Todos os 16 filhos de Pompilio e Lourdes nasceram em Campinas, SP, informado por Marcos em 31/12/2026; local preenchido ou corrigido em 11 perfis da árvore dele no MyHeritage (Ana Maria, Míriam, Eliseo, Marta, Pedro, Ester, Ivonete, Débora, Maria, Andréa e Daniel), os outros 5 já constavam Campinas.
+- Daniel Tomaz Alves: nascimento 22/08/1988, em Campinas, SP, informado por Marcos em 31/12/2026; no site constava 22/08/1990.
+- Sepultamento de Pompilio completado na árvore de Marcos como Cemitério Parque das Flores, Campinas, SP.
