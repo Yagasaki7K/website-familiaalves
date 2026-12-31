@@ -206,3 +206,17 @@ Roteiro para Anderson usar na conversa, sem pressa e sem corrigir a memória de 
 20. Tem alguma história da família que nunca foi escrita e que o senhor ou a senhora quer deixar registrada?
 
 Depois da conversa, trazer o áudio, as anotações ou só o resumo. Cada afirmação entra nesta nota como relato identificado, e o que der para conferir em cartório, igreja, corporação e cemitério vira o próximo passo do plano.
+
+## Atualização 31/12/2026 - relato MyHeritage de Marcos
+
+Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), recolhido pelo Assistente com aprovação de Marcos, somente leitura, nada alterado lá. Sem documento conferido; tratar como relato, não fato provado.
+
+- Pompilio Alves Filho: 24/08/1924, Anchieta/BA - 13/07/2024, Campinas, 99 anos, sepultamento no Cemitério Parque das Flores. Pais não constam.
+- Lourdes Tomaz Alves: 05/06/1929 - 30/04/2014, 84 anos. Local de nascimento, local de falecimento, sepultamento e pais não constam. Casamento: data e local não constam.
+- Filhos ligados ao casal (13, nesta ordem): Ana Maria (1951), Míriam (1952), João (1954-2015), Raquel (1955), Eliseo (1958), Marcos (1959), Marlene (02/09/1960), Marta (1961), Lucas (1963), Pedro (1967), Ester (1970), Ivonete Aparecida (1970) e Débora (22/05/1972).
+- Divergentes sem confirmar: Andréa Ribeiro Alves Bonfim, Daniel Tomaz Alves (22/08/1990 no site) e Maria Alves (falecida, sem datas) constam entre os 16 filhos no site, mas não estão ligados ao casal no MyHeritage. Mantidos no fim da lista, marcados DIVERGENTE, aguardando confirmação de Marcos se são filhos do casal, de outra geração ou registro duplicado.
+- João: site 05/06/1955-14/09/2015, MyHeritage 1954-2015. Ester e Ivonete ambas em 1970 nos dois lugares.
+- Filomena é Lena: Anderson confirmou em 31/12/2026 que Filomena de Jesus da Silva é a Lena das uniões de Marcos no MyHeritage; unificada como Filomena de Jesus da Silva (Lena). Uniões relatadas: Glória, Lena/Filomena, Ivonete e Natália; Ivonete segue sem confirmação no site.
+- Mato Grosso (sem registro de mudança com data): Kacilene nasceu em Cuiabá em 1988 e Kacia em Tangará da Serra em 1993, filhas de Marlene; Nicoly nasceu em Cuiabá em 1995 e Valentina, filha dela, em Cuiabá em 2017; João Gabriel Torres nasceu em Cuiabá em 2001; Nilo Torres faleceu em Tangará da Serra em 1995.
+- Marlene: cônjuge Cecílio no site, Cacilio (1956-2006) no MyHeritage; filhos Kacilene, Kamila, Kacia e Kalebe. Ana Maria com Wantuil e Fernanda, Juliana e Santiago.
+- Mídia: 90 itens na conta de Marcos, maioria retratos, incluindo Pompilio e Lourdes idosos; nada baixado.
