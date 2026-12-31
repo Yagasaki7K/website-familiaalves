@@ -232,3 +232,4 @@ Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), reco
 - Ana Maria: Marcos informou em 31/12/2026 nascimento em 26/09/1951.
 - Thais: Marcos corrigiu em 31/12/2026 para Thais Cristina de Alcântara, filha de Marcos com Ivonete Alcântara; no site constava só Thais, com mãe desconhecida. Ivonete Alcântara é pessoa distinta de Ivonete Aparecida Alves Costa, irmã de Marcos.
 - Andréa Ribeiro Alves Bonfim: Marcos informou em 31/12/2026 nascimento em 23/11/1971.
+- Alice: Marcos informou em 31/12/2026 que Daniel tem uma filha chamada Alice, do relacionamento com Janaina; registrada como filha de Daniel, ligada a Janaina, sem outros dados.

@@ -384,12 +384,12 @@ export const familia = {
       nascimento: "22/08/1988",
       localNascimento: "Campinas, SP",
       falecimento: null,
-      filhos: null,
+      filhos: [{ nome: "Alice", anotacaoEntreParenteses: "Janaina" }],
       netos: null,
       bisnetos: null,
       qualidade: "pista",
       notaQualidade:
-        "Filho de Pompílio e Lourdes, nascimento 22/08/1988 em Campinas, SP, informado por Marcos em 31/12/2026; no site constava 22/08/1990.",
+        "Filho de Pompílio e Lourdes, nascimento 22/08/1988 em Campinas, SP, informado por Marcos em 31/12/2026; no site constava 22/08/1990. Marcos informou em 31/12/2026 que Daniel tem uma filha chamada Alice, do relacionamento com Janaina.",
     },
   ],
 };
