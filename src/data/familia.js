@@ -179,7 +179,7 @@ export const familia = {
     },
     {
       id: "raquel-alves-dos-santos",
-      nome: "Raquel Alves dos Santos",
+      nome: "Raquel Alves",
       conjuge: null,
       nascimento: "11/11/1955",
       falecimento: null,
@@ -191,7 +191,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "Cônjuge consta só como placeholder comentado e netos como \"xx (Xx), xx (Xx) e xx (Xx)\" visíveis: são placeholders (pista), não nomes nem contagem, por isso null.",
+        "Marcos informou em 31/12/2026 que ela usa somente Raquel Alves. Cônjuge consta só como placeholder comentado e netos como \"xx (Xx), xx (Xx) e xx (Xx)\" visíveis: são placeholders (pista), não nomes nem contagem, por isso null.",
     },
     {
       id: "eliseo-alves",

@@ -164,7 +164,7 @@ function Unioes({ filho, descendentes, profundidade = 2 }) {
             style={{ '--d': `${profundidade * 90 + gi * 60}ms` }}
           >
             <span className="tnode-papel">
-              {grupo.ex ? 'Ex-esposa' : grupo.desconhecido ? 'Sem registro' : '♥'}
+              {grupo.ex ? 'Ex-esposa' : grupo.desconhecido ? 'Sem registro' : <span className="heart-icon">♥</span>}
             </span>
             <strong>{grupo.parceiro}{grupo.falecido ? ' ✝' : ''}</strong>
             <span className="tnode-anotacao">{grupo.rotuloParceiro}</span>
@@ -482,7 +482,7 @@ export default function Arvore() {
       <p className="tree-legenda">
         <span>☆ nascimento</span>
         <span>✝ falecimento</span>
-        <span>♥ cônjuge, esposa ou semelhante ligada à família</span>
+        <span><span className="heart-icon">♥</span> cônjuge, esposa ou semelhante ligada à família</span>
         <span>Filhos separados por mãe ou pai, conforme o registro.</span>
       </p>
 
