@@ -1,5 +1,6 @@
 import { familia } from './data/familia'
 import Reveal from './components/Reveal'
+import logo from './assets/logo.png'
 
 const simbolos = [
   ['Coroas', 'O Rei Pompílio e a Rainha Lourdes.'],
@@ -20,6 +21,7 @@ export default function App() {
     <main>
       <section className="hero">
         <div>
+          <img className="hero-logo" src={logo} alt="Logo oficial da Família Alves" />
           <p className="flutua">אבנעזר</p>
           <h1>Família Alves</h1>
           <p className="lema">Ebenézer - até aqui nos ajudou o Senhor</p>

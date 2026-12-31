@@ -3,6 +3,7 @@
 a{color:var(--azul2);text-decoration:none}
 .hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:4rem 1.5rem;background:radial-gradient(900px 500px at 50% -10%,#2a6cb8 0,transparent 60%),linear-gradient(180deg,#0d2c52,#123a6d 55%,#f7f3ea);color:#fff}
 .hero h1{font-size:clamp(2.6rem,7vw,5.5rem);margin:.4rem 0;letter-spacing:.02em}
+.hero-logo{display:block;width:min(280px,70vw);height:auto;margin:0 auto 1rem;border-radius:18px}
 .hero .lema{font-size:clamp(1.1rem,2.4vw,1.6rem);color:#f3d97b}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
 .reveal.on{opacity:1;transform:none}
