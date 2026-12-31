@@ -238,3 +238,4 @@ Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), reco
 - Lourdes e João: Marcos informou em 31/12/2026, via árvore dele no MyHeritage, que Lourdes nasceu em Itapira, SP, faleceu em Campinas, SP e foi sepultada no Cemitério Parque das Flores, Campinas, SP; João Alves faleceu em Campinas, SP, em 14/09/2015 e foi sepultado no mesmo cemitério.
 - Marcelo Vinicius Tomaz Alves: local de nascimento corrigido para Campinas, SP, na árvore de Marcos no MyHeritage, informado em 31/12/2026.
 - Daniel e Janaina: Janaina adicionada como esposa de Daniel Tomaz Alves, e Alice como filha de Daniel com Janaina, somente com o nome, informado em 31/12/2026.
+- Marlene Alves Torres de Azevedo: Marcos informou em 31/12/2026 que esse é o nome correto dela e que ela e Cacílio Torres de Azevedo casaram em 17/01/1987; no site constava Marlene Torres de Azevedo, sem data de casamento.

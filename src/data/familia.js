@@ -252,9 +252,10 @@ export const familia = {
     },
     {
       id: "marlene-torres-de-azevedo",
-      nome: "Marlene Torres de Azevedo",
+      nome: "Marlene Alves Torres de Azevedo",
       conjuge: "Cacílio Torres de Azevedo",
       conjugeFalecido: true,
+      casamento: "17/01/1987",
       nascimento: "02/09/1960",
       localNascimento: "Campinas, SP",
       falecimento: null,
@@ -271,7 +272,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "Marcos confirmou em 31/12/2026: o marido de Marlene é Cacílio (1956-2006 no relato MyHeritage). Mato Grosso: Kacilene nasceu em Cuiabá em 1988 e Kacia em Tangará da Serra em 1993; Nilo Torres faleceu em Tangará da Serra em 1995 (relato MyHeritage).",
+        "Marcos confirmou em 31/12/2026: o marido de Marlene é Cacílio (1956-2006 no relato MyHeritage). Marcos informou em 31/12/2026 que o nome correto é Marlene Alves Torres de Azevedo e que ela e Cacílio Torres de Azevedo casaram em 17/01/1987. Mato Grosso: Kacilene nasceu em Cuiabá em 1988 e Kacia em Tangará da Serra em 1993; Nilo Torres faleceu em Tangará da Serra em 1995 (relato MyHeritage).",
     },
     {
       id: "marta-alves-wally",
