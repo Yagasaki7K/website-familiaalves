@@ -14,7 +14,7 @@
 //   campo `anotacaoEntreParenteses`, sem interpretar o parentesco além do que
 //   a fonte escreveu.
 // - Grafias foram mantidas como na fonte, mesmo quando divergem entre si
-//   (ex.: "Marta Alves Wally" e o cônjuge "Wandir Wially Junior").
+//   (ex.: grafia antiga registrada no site antigo, corrigida com nota de qualidade).
 //
 // Qualidade do dado:
 // - "provado": respaldado por documento lido. Vale para a filiação de
@@ -257,7 +257,7 @@ export const familia = {
     },
     {
       id: "marta-alves-wally",
-      nome: "Marta Alves Wally",
+      nome: "Marta Alves Wially",
       conjuge: "Wandir Wially Junior",
       nascimento: "02/09/1961",
       falecimento: null,
@@ -266,7 +266,7 @@ export const familia = {
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "Grafias preservadas como na fonte: \"Wally\" no nome dela e \"Wially\" no nome do cônjuge. Netos constam só como placeholder comentado, por isso null.",
+        "Marcos confirmou em 31/12/2026: o sobrenome é Marta Alves Wially, igual ao do cônjuge; no site antigo constava Wally. Netos constam só como placeholder comentado, por isso null.",
     },
     {
       id: "lucas-alves",

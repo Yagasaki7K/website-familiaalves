@@ -224,3 +224,4 @@ Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), reco
 - Marcos Tomaz Alves: Anderson informou em 31/12/2026 que Marcos Alves é Marcos Tomaz Alves e deixou de ser Ceneme ao se separar de Natália.
 - Miriam: Marcos informou em 31/12/2026 que ela usa somente Miriam Alves; no site consta Miriam Alves.
 - Raquel: Marcos informou em 31/12/2026 que ela usa somente Raquel Alves; no site consta Raquel Alves.
+- Marta: Marcos corrigiu em 31/12/2026 a grafia para Marta Alves Wially, igual à do cônjuge; no site antigo constava Marta Alves Wally.
