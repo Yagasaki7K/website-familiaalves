@@ -80,7 +80,7 @@ Regras de preenchimento:
 - `null` significa ausência de registro na fonte. Nunca troque `null` por chute, por zero, por lista vazia com sentido de "não teve" ou por texto de preenchimento.
 - Placeholder da fonte, como `xx/xx/xx`, `XXXXXXXX` ou `Xx, xx, xx`, vira `null` e a explicação fica em `notaQualidade`.
 - Nome entre parênteses fica preservado em `anotacaoEntreParenteses`, exatamente como registrado. É essa anotação que liga neto ao filho e bisneto ao neto, e que separa filho pela mãe ou pelo pai. Não interprete além do que a fonte escreveu sem anotar a interpretação como inferência.
-- Descendente sem nome registrado fica com `nome: null` e a anotação preservada, por exemplo o neto de João Alves registrado só pela anotação Rodrigo. Na tela, mostre nome a confirmar, nunca um nome inventado.
+- Descendente sem nome registrado fica com `nome: null` e a anotação preservada, sem inventar nome. Na tela, mostre nome a confirmar, nunca um nome inventado.
 - Data só entra com dia, mês e ano quando a fonte traz os três. Se a fonte traz só ano ou só pista de ano, registre na nota como pista e deixe o campo de data em `null`, salvo se Anderson mandar mudar o formato e a tela acompanhar.
 - Toda alteração de dado atualiza `qualidade` e `notaQualidade` da pessoa e, quando mudar o estado da pesquisa, `docs/pesquisa.md` e o diário de passos.
 - Não renomeie campo, `id` ou valor de qualidade por gosto. A tela depende deles. Se precisar mudar, mude dado, tela e legenda juntos e valide.

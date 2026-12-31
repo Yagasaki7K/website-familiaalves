@@ -175,11 +175,14 @@ export const familia = {
         { nome: "Thomas", anotacaoEntreParenteses: "Eliete" },
         { nome: "João", anotacaoEntreParenteses: "Eliete" },
       ],
-      netos: [{ nome: null, anotacaoEntreParenteses: "Rodrigo" }],
+      netos: [
+        { nome: "Ana Flávia", anotacaoEntreParenteses: "Rodrigo" },
+        { nome: "Clara", anotacaoEntreParenteses: "Rodrigo" },
+      ],
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "Marcos confirmou em 31/12/2026: João nasceu em 05/06/1954. Marcado como falecido na lista (classe death). O neto consta como \"xx (Rodrigo)\": nome ausente (null), apenas a anotação entre parênteses é pista.",
+        "Marcos confirmou em 31/12/2026: João nasceu em 05/06/1954. Marcado como falecido na lista (classe death). Marcos informou em 31/12/2026 que Rodrigo, filho de Oyama, tem duas filhas, Ana Flávia e Clara; no site constava um descendente sem nome ligado a Rodrigo.",
     },
     {
       id: "raquel-alves-dos-santos",
@@ -189,14 +192,15 @@ export const familia = {
       localNascimento: "Campinas, SP",
       falecimento: null,
       filhos: [
-        { nome: "André", anotacaoEntreParenteses: "Célio" },
-        { nome: "Leonardo", anotacaoEntreParenteses: "Célio" },
+        { nome: "André", anotacaoEntreParenteses: "Idelino" },
+        { nome: "Leonardo", anotacaoEntreParenteses: "Idelino" },
+        { nome: "Carolina", anotacaoEntreParenteses: "Idelino" },
       ],
       netos: null,
       bisnetos: null,
       qualidade: "memória",
       notaQualidade:
-        "Marcos informou em 31/12/2026 que ela usa somente Raquel Alves. Cônjuge consta só como placeholder comentado e netos como \"xx (Xx), xx (Xx) e xx (Xx)\" visíveis: são placeholders (pista), não nomes nem contagem, por isso null.",
+        "Marcos informou em 31/12/2026 que ela usa somente Raquel Alves e corrigiu: André, Leonardo e Carolina são filhos de Raquel com Idelino; no site André e Leonardo constavam anotados como filhos de Célio e Carolina não constava. Netos constam só como placeholders, por isso null.",
     },
     {
       id: "eliseo-alves",

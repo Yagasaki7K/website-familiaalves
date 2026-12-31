@@ -233,3 +233,5 @@ Fonte: relato da árvore de Marcos Tomaz Alves no MyHeritage (144 pessoas), reco
 - Thais: Marcos corrigiu em 31/12/2026 para Thais Cristina de Alcântara, filha de Marcos com Ivonete Alcântara; no site constava só Thais, com mãe desconhecida. Ivonete Alcântara é pessoa distinta de Ivonete Aparecida Alves Costa, irmã de Marcos.
 - Andréa Ribeiro Alves Bonfim: Marcos informou em 31/12/2026 nascimento em 23/11/1971.
 - Alice: Marcos informou em 31/12/2026 que Daniel tem uma filha chamada Alice, do relacionamento com Janaina; registrada como filha de Daniel, ligada a Janaina, sem outros dados.
+- Raquel Alves: Marcos corrigiu em 31/12/2026 que André, Leonardo e Carolina são filhos dela com Idelino; no site André e Leonardo constavam anotados como filhos de Célio e Carolina não constava.
+- Rodrigo: Marcos informou em 31/12/2026 que Rodrigo, filho de Oyama, tem duas filhas, Ana Flávia e Clara; no site constava um descendente sem nome ligado a Rodrigo.
