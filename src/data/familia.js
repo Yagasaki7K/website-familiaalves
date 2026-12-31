@@ -227,11 +227,11 @@ export const familia = {
         { nome: "Thais", anotacaoEntreParenteses: "Desconhecida" },
         { nome: "Alana", anotacaoEntreParenteses: "Natália" },
       ],
-      netos: null,
+      netos: [{ nome: "Heitor", anotacaoEntreParenteses: "Talita" }],
       bisnetos: null,
       qualidade: "provado",
       notaQualidade:
-        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Tomaz Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo. Anderson confirmou em 31/12/2026: Filomena de Jesus da Silva é a mesma pessoa registrada como Lena nas uniões de Marcos no MyHeritage; no site consta só Filomena de Jesus da Silva. Filhos separados pelas mães conforme as anotações: Talita e Jonathan (Glória), Anderson e Marcelo (Filomena), Thais (mãe desconhecida) e Alana (Natália). Anderson informou em 29/12/2026 que Marcos não é mais casado com Natália, registrada como ex-esposa. Anderson informou em 31/12/2026 que Marcos é Marcos Tomaz Alves e deixou de ser Ceneme ao se separar de Natália. Netos constam só como placeholder comentado, por isso null.",
+        "Vínculo provado pela certidão de nascimento de Anderson: pai Marcos Tomaz Alves, natural de Campinas, filho de Pompílio Alves Filho e Lourdes Tomaz Alves; mãe de Anderson, Filomena de Jesus da Silva, natural de São Paulo. Anderson confirmou em 31/12/2026: Filomena de Jesus da Silva é a mesma pessoa registrada como Lena nas uniões de Marcos no MyHeritage; no site consta só Filomena de Jesus da Silva. Filhos separados pelas mães conforme as anotações: Talita e Jonathan (Glória), Anderson e Marcelo (Filomena), Thais (mãe desconhecida) e Alana (Natália). Anderson informou em 29/12/2026 que Marcos não é mais casado com Natália, registrada como ex-esposa. Anderson informou em 31/12/2026 que Marcos é Marcos Tomaz Alves e deixou de ser Ceneme ao se separar de Natália. Anderson informou em 31/12/2026 que Heitor é filho de Talita; os demais netos constam só como placeholder comentado.",
     },
     {
       id: "marlene-torres-de-azevedo",
