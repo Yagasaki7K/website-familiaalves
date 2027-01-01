@@ -32,7 +32,7 @@ function gruposPorOutroGenitor(filho) {
   for (const crianca of filho.filhos || []) {
     const anotacao = crianca.anotacaoEntreParenteses
     if (anotacao && anotacao !== 'Desconhecida') {
-      const uniao = (filho.unioes || []).find((u) => u.nome.startsWith(anotacao))
+      const uniao = (filho.unioes || []).find((u) => u.nome.startsWith(anotacao) || u.nome.includes(anotacao))
       const conjugeAnotado = filho.conjuge?.startsWith(anotacao) ? filho.conjuge : null
       obter(`anotacao:${anotacao}`, {
         parceiro: uniao?.nome || conjugeAnotado || anotacao,
@@ -41,6 +41,11 @@ function gruposPorOutroGenitor(filho) {
         casamento: uniao?.casamento || (conjugeAnotado ? filho.casamento : null),
         localCasamento: uniao?.localCasamento || (conjugeAnotado ? filho.localCasamento : null),
         divorcio: uniao?.divorcio || null,
+        separacao: uniao?.separacao || null,
+        falecido: Boolean(uniao?.falecimento),
+        falecimento: uniao?.falecimento || null,
+        localFalecimento: uniao?.localFalecimento || null,
+        sepultamento: uniao?.sepultamento || null,
         nascimento: uniao?.nascimento || (conjugeAnotado ? filho.conjugeNascimento : null),
         localNascimento: uniao?.localNascimento || (conjugeAnotado ? filho.conjugeLocalNascimento : null),
         falecido: Boolean(filho.conjugeFalecido && conjugeAnotado),
@@ -70,6 +75,11 @@ function gruposPorOutroGenitor(filho) {
         casamento: uniao.casamento,
         localCasamento: uniao.localCasamento,
         divorcio: uniao.divorcio,
+        separacao: uniao.separacao,
+        falecido: Boolean(uniao.falecimento),
+        falecimento: uniao.falecimento || null,
+        localFalecimento: uniao.localFalecimento || null,
+        sepultamento: uniao.sepultamento || null,
         nascimento: uniao.nascimento,
         localNascimento: uniao.localNascimento,
       }).filhos.push(crianca)
@@ -103,6 +113,11 @@ function gruposPorOutroGenitor(filho) {
         casamento: uniao.casamento,
         localCasamento: uniao.localCasamento,
         divorcio: uniao.divorcio,
+        separacao: uniao.separacao,
+        falecido: Boolean(uniao.falecimento),
+        falecimento: uniao.falecimento || null,
+        localFalecimento: uniao.localFalecimento || null,
+        sepultamento: uniao.sepultamento || null,
         nascimento: uniao.nascimento,
         localNascimento: uniao.localNascimento,
       })
@@ -199,6 +214,11 @@ function Unioes({ filho, descendentes, profundidade = 2 }) {
             </span>
             <strong>{grupo.parceiro}{grupo.falecido ? ' ✝' : ''}</strong>
             <span className="tnode-anotacao">{grupo.rotuloParceiro}</span>
+            {grupo.falecimento && (
+              <span className="tnode-anotacao">
+                ✝ {grupo.falecimento}{grupo.localFalecimento ? `, ${grupo.localFalecimento}` : ''}
+              </span>
+            )}
             {grupo.casamento && (
               <span className="tnode-anotacao">
                 ♥ {grupo.casamento}{grupo.localCasamento ? `, ${grupo.localCasamento}` : ''}
@@ -556,6 +576,13 @@ export default function Arvore() {
                     Nascimento: {grupo.nascimento}{grupo.localNascimento ? `, ${grupo.localNascimento}` : ''}
                   </>
                 )}
+                {grupo.falecimento && (
+                  <>
+                    <br />
+                    Falecimento: {grupo.falecimento}{grupo.localFalecimento ? `, ${grupo.localFalecimento}` : ''}
+                    {grupo.sepultamento ? <><br />Sepultamento: {grupo.sepultamento}</> : ''}
+                  </>
+                )}
                 {grupo.casamento && (
                   <>
                     <br />
@@ -563,6 +590,12 @@ export default function Arvore() {
                     {detalhe.celebracaoCasamento && grupo.parceiro === detalhe.conjuge
                       ? ` (celebração em ${detalhe.celebracaoCasamento})`
                       : ''}
+                  </>
+                )}
+                {grupo.separacao && (
+                  <>
+                    <br />
+                    Separação: {grupo.separacao}
                   </>
                 )}
                 {grupo.divorcio && (
