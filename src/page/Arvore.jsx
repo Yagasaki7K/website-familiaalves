@@ -38,6 +38,11 @@ function gruposPorOutroGenitor(filho) {
         parceiro: uniao?.nome || conjugeAnotado || anotacao,
         rotuloParceiro: uniao?.rotulo || (conjugeAnotado ? `Cônjuge, ${rotulo.toLowerCase()}` : rotulo),
         ex: Boolean(uniao?.ex),
+        casamento: uniao?.casamento || (conjugeAnotado ? filho.casamento : null),
+        localCasamento: uniao?.localCasamento || (conjugeAnotado ? filho.localCasamento : null),
+        divorcio: uniao?.divorcio || null,
+        nascimento: uniao?.nascimento || (conjugeAnotado ? filho.conjugeNascimento : null),
+        localNascimento: uniao?.localNascimento || (conjugeAnotado ? filho.conjugeLocalNascimento : null),
         falecido: Boolean(filho.conjugeFalecido && conjugeAnotado),
       }).filhos.push(crianca)
     } else if (anotacao === 'Desconhecida') {
@@ -50,7 +55,23 @@ function gruposPorOutroGenitor(filho) {
       obter(`conjuge:${filho.conjuge}`, {
         parceiro: filho.conjuge,
         rotuloParceiro: 'Cônjuge',
+        casamento: filho.casamento,
+        localCasamento: filho.localCasamento,
+        nascimento: filho.conjugeNascimento,
+        localNascimento: filho.conjugeLocalNascimento,
         falecido: Boolean(filho.conjugeFalecido),
+      }).filhos.push(crianca)
+    } else if ((filho.unioes || []).length === 1) {
+      const uniao = filho.unioes[0]
+      obter(`uniao:${uniao.nome}`, {
+        parceiro: uniao.nome,
+        rotuloParceiro: uniao.rotulo || rotulo,
+        ex: Boolean(uniao.ex),
+        casamento: uniao.casamento,
+        localCasamento: uniao.localCasamento,
+        divorcio: uniao.divorcio,
+        nascimento: uniao.nascimento,
+        localNascimento: uniao.localNascimento,
       }).filhos.push(crianca)
     } else {
       obter('sem-registro', {
@@ -65,6 +86,10 @@ function gruposPorOutroGenitor(filho) {
     obter(`conjuge:${filho.conjuge}`, {
       parceiro: filho.conjuge,
       rotuloParceiro: 'Cônjuge',
+      casamento: filho.casamento,
+      localCasamento: filho.localCasamento,
+      nascimento: filho.conjugeNascimento,
+      localNascimento: filho.conjugeLocalNascimento,
       falecido: Boolean(filho.conjugeFalecido),
     })
   }
@@ -75,6 +100,11 @@ function gruposPorOutroGenitor(filho) {
         parceiro: uniao.nome,
         rotuloParceiro: uniao.rotulo || rotulo,
         ex: Boolean(uniao.ex),
+        casamento: uniao.casamento,
+        localCasamento: uniao.localCasamento,
+        divorcio: uniao.divorcio,
+        nascimento: uniao.nascimento,
+        localNascimento: uniao.localNascimento,
       })
     }
   }
@@ -130,6 +160,7 @@ function NoDescendente({ no, profundidade, indice, mostrarAnotacao = false }) {
     <li>
       <div className="tnode small" style={{ '--d': `${profundidade * 90 + indice * 45}ms` }}>
         <strong>{no.nome || 'Nome a confirmar'}</strong>
+        {no.aniversario && <span className="tnode-anotacao">☆ {no.aniversario}</span>}
         {mostrarAnotacao && no.anotacaoEntreParenteses && (
           <span className="tnode-anotacao">({no.anotacaoEntreParenteses})</span>
         )}
@@ -168,6 +199,11 @@ function Unioes({ filho, descendentes, profundidade = 2 }) {
             </span>
             <strong>{grupo.parceiro}{grupo.falecido ? ' ✝' : ''}</strong>
             <span className="tnode-anotacao">{grupo.rotuloParceiro}</span>
+            {grupo.casamento && (
+              <span className="tnode-anotacao">
+                ♥ {grupo.casamento}{grupo.localCasamento ? `, ${grupo.localCasamento}` : ''}
+              </span>
+            )}
           </div>
           {grupo.filhos.length > 0 && (
             <ul className="ramo">
@@ -512,8 +548,29 @@ export default function Arvore() {
             {gruposPorOutroGenitor(detalhe).map((grupo) => (
               <p key={grupo.chave}>
                 <strong>{grupo.parceiro}</strong>
-                {grupo.ex ? ' (ex-esposa)' : ''}
+                {grupo.ex ? ' (ex)' : ''}
                 {grupo.falecido ? ' (falecido)' : ''} - {grupo.rotuloParceiro}
+                {grupo.nascimento && (
+                  <>
+                    <br />
+                    Nascimento: {grupo.nascimento}{grupo.localNascimento ? `, ${grupo.localNascimento}` : ''}
+                  </>
+                )}
+                {grupo.casamento && (
+                  <>
+                    <br />
+                    Casamento: {grupo.casamento}{grupo.localCasamento ? `, ${grupo.localCasamento}` : ''}
+                    {detalhe.celebracaoCasamento && grupo.parceiro === detalhe.conjuge
+                      ? ` (celebração em ${detalhe.celebracaoCasamento})`
+                      : ''}
+                  </>
+                )}
+                {grupo.divorcio && (
+                  <>
+                    <br />
+                    Divórcio: {grupo.divorcio}
+                  </>
+                )}
                 {grupo.filhos.length > 0 && (
                   <>
                     <br />
@@ -522,6 +579,13 @@ export default function Arvore() {
                 )}
               </p>
             ))}
+            {detalhe.descendenteConjuge && (
+              <p>
+                <strong>{detalhe.descendenteConjuge.descendente}</strong> e{' '}
+                <strong>{detalhe.descendenteConjuge.conjuge}</strong> - casamento em{' '}
+                {detalhe.descendenteConjuge.casamento}. {detalhe.descendenteConjuge.rotulo}.
+              </p>
+            )}
             {nomes(detalhe.netos) && <p><strong>Netos:</strong> {nomes(detalhe.netos)}</p>}
             {nomes(detalhe.bisnetos) && <p><strong>Bisnetos:</strong> {nomes(detalhe.bisnetos)}</p>}
             {modo === 'avancada' && (
